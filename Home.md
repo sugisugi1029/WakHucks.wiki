@@ -5,6 +5,9 @@
 ＜blender→facerig＞
 http://www.kyucon.com/blog/2018/03/blender3dfacerig.html
 <br>
+＜blenderをメタセコイア風に＞
+https://sites.google.com/site/tomo0web/home/blender-lab/metasequoiatheme
+<br>
 * 表情編
 ＜facerig用ボーン設定＞
 http://bakemonoyafr.blogspot.com/search/label/faceRig?updated-max=2016-01-18T10:23:00%2B09:00&max-results=20&start=17&by-date=false
