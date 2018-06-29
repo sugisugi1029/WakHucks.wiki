@@ -1,9 +1,8 @@
 **Welcome to the WakHucks wiki!**
 
 # 3Dモデリング
-* blender関係 
+*** blender関係** 
 <br>
-
 ＜blender→facerig インポート時各種パラメータなど＞<br>
 http://www.kyucon.com/blog/2018/03/blender3dfacerig.html
 <br>
@@ -24,6 +23,6 @@ http://dskjal.com/blender/bone-face-rig.html
 https://sites.google.com/site/tomo0web/home/blender-lab/metasequoiatheme
 <br>
 
-* 表情編 <br>
+*** 表情編 <br>**
 ＜facerig用ボーン設定＞<br>
 http://bakemonoyafr.blogspot.com/search/label/faceRig?updated-max=2016-01-18T10:23:00%2B09:00&max-results=20&start=17&by-date=false
