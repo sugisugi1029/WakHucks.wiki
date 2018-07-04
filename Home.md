@@ -26,3 +26,15 @@ https://sites.google.com/site/tomo0web/home/blender-lab/metasequoiatheme
 *** 表情編 <br>**
 ＜facerig用ボーン設定＞<br>
 http://bakemonoyafr.blogspot.com/search/label/faceRig?updated-max=2016-01-18T10:23:00%2B09:00&max-results=20&start=17&by-date=false
+
+
+# Axis Neuron
+**精度向上のために**
+* 身体情報を入力すること
+* Model Alighnmentを調整すること（Yaw＝モデルの方向、Pitch=垂直方向との向き、Roll＝水平方向との向き）
+* Hub, NeuronのUpgrade
+* Neuron自体のcalibration(propコードを用いて）
+
+**変換ツール**
+* MTS→AVI <br>
+https://www.media.io/jp/convert/mts-to-mp4.html
